@@ -1,7 +1,14 @@
 [
   {
     "nom": "Tâches du jour",
-    "taches": [],
+    "taches": [
+      {
+        "texte": "Réponse CP rachat prest.",
+        "etat": "a_faire",
+        "deadline": "2026-11-24",
+        "origine": "dbTrad"
+      }
+    ],
     "speciale": true
   },
   {
@@ -74,6 +81,21 @@
     "nom": "Couvet",
     "taches": [
       {
+        "texte": "Mail BCV acompte 5",
+        "etat": "a_faire",
+        "deadline": "2026-11-29"
+      },
+      {
+        "texte": "Payer acompte 5",
+        "etat": "a_faire",
+        "deadline": "2026-11-29"
+      },
+      {
+        "texte": "Valider Avenant murs",
+        "etat": "a_faire",
+        "deadline": "2026-11-29"
+      },
+      {
         "texte": "Ne pas oublier plinthes",
         "etat": "fait",
         "deadline": "2026-11-20"
@@ -84,7 +106,7 @@
         "deadline": "2026-11-20"
       },
       {
-        "texte": "Prendre rendez-vous menuisier",
+        "texte": "Tél menuisier modif armoire hall",
         "etat": "fait",
         "deadline": ""
       },
@@ -98,11 +120,6 @@
   {
     "nom": "dbTrad",
     "taches": [
-      {
-        "texte": "Réponse CP rachat prest.",
-        "etat": "a_faire",
-        "deadline": ""
-      },
       {
         "texte": "Envoi factures impayées",
         "etat": "fait",
