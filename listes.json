@@ -7,6 +7,42 @@
         "etat": "a_faire",
         "deadline": "2026-11-24",
         "origine": "dbTrad"
+      },
+      {
+        "texte": "Mail BCV acompte 5",
+        "etat": "a_faire",
+        "deadline": "2026-11-29",
+        "origine": "Couvet"
+      },
+      {
+        "texte": "Payer acompte 5",
+        "etat": "a_faire",
+        "deadline": "2026-11-29",
+        "origine": "Couvet"
+      },
+      {
+        "texte": "Valider Avenant murs",
+        "etat": "a_faire",
+        "deadline": "2026-11-29",
+        "origine": "Couvet"
+      },
+      {
+        "texte": "remercier fidu, feed-back prêt, question acomptes",
+        "etat": "a_faire",
+        "deadline": "2026-11-29",
+        "origine": "Admin"
+      },
+      {
+        "texte": "Envoyer feuille d'impôt Valais",
+        "etat": "a_faire",
+        "deadline": "2026-11-29",
+        "origine": "Admin"
+      },
+      {
+        "texte": "Demander infos chatière",
+        "etat": "a_faire",
+        "deadline": "2026-11-29",
+        "origine": "Maison"
       }
     ],
     "speciale": true
@@ -81,21 +117,6 @@
     "nom": "Couvet",
     "taches": [
       {
-        "texte": "Mail BCV acompte 5",
-        "etat": "a_faire",
-        "deadline": "2026-11-29"
-      },
-      {
-        "texte": "Payer acompte 5",
-        "etat": "a_faire",
-        "deadline": "2026-11-29"
-      },
-      {
-        "texte": "Valider Avenant murs",
-        "etat": "a_faire",
-        "deadline": "2026-11-29"
-      },
-      {
         "texte": "Ne pas oublier plinthes",
         "etat": "fait",
         "deadline": "2026-11-20"
@@ -135,16 +156,6 @@
   {
     "nom": "Admin",
     "taches": [
-      {
-        "texte": "remercier fidu, feed-back prêt, question acomptes",
-        "etat": "a_faire",
-        "deadline": "2026-11-29"
-      },
-      {
-        "texte": "Envoyer feuille d'impôt Valais",
-        "etat": "a_faire",
-        "deadline": "2026-11-29"
-      },
       {
         "texte": "Commande et migration Comptabase",
         "etat": "a_faire",
