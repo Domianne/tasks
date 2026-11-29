@@ -136,12 +136,17 @@
     "nom": "Admin",
     "taches": [
       {
-        "texte": "Commande et migration Comptabase",
+        "texte": "remercier fidu, feed-back prêt, question acomptes",
         "etat": "a_faire",
-        "deadline": ""
+        "deadline": "2026-11-29"
       },
       {
         "texte": "Envoyer feuille d'impôt Valais",
+        "etat": "a_faire",
+        "deadline": "2026-11-29"
+      },
+      {
+        "texte": "Commande et migration Comptabase",
         "etat": "a_faire",
         "deadline": ""
       },
