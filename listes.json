@@ -9,24 +9,6 @@
         "origine": "dbTrad"
       },
       {
-        "texte": "Mail BCV acompte 5",
-        "etat": "a_faire",
-        "deadline": "2026-11-29",
-        "origine": "Couvet"
-      },
-      {
-        "texte": "Payer acompte 5",
-        "etat": "a_faire",
-        "deadline": "2026-11-29",
-        "origine": "Couvet"
-      },
-      {
-        "texte": "Valider Avenant murs",
-        "etat": "a_faire",
-        "deadline": "2026-11-29",
-        "origine": "Couvet"
-      },
-      {
         "texte": "remercier fidu, feed-back prêt, question acomptes",
         "etat": "a_faire",
         "deadline": "2026-11-29",
@@ -37,12 +19,6 @@
         "etat": "a_faire",
         "deadline": "2026-11-29",
         "origine": "Admin"
-      },
-      {
-        "texte": "Demander infos chatière",
-        "etat": "a_faire",
-        "deadline": "2026-11-29",
-        "origine": "Maison"
       }
     ],
     "speciale": true
@@ -65,6 +41,11 @@
         "texte": "Contacter TCS HOME robinet/armoire",
         "etat": "a_faire",
         "deadline": ""
+      },
+      {
+        "texte": "Demander infos chatière",
+        "etat": "fait",
+        "deadline": "2026-11-29"
       }
     ]
   },
@@ -127,6 +108,21 @@
         "deadline": "2026-11-20"
       },
       {
+        "texte": "Payer acompte 5",
+        "etat": "fait",
+        "deadline": "2026-11-29"
+      },
+      {
+        "texte": "Mail BCV acompte 5",
+        "etat": "fait",
+        "deadline": "2026-11-29"
+      },
+      {
+        "texte": "Valider Avenant murs",
+        "etat": "fait",
+        "deadline": "2026-11-29"
+      },
+      {
         "texte": "Tél menuisier modif armoire hall",
         "etat": "fait",
         "deadline": ""
@@ -141,6 +137,11 @@
   {
     "nom": "dbTrad",
     "taches": [
+      {
+        "texte": "accuser réception correction 2 personnes",
+        "etat": "a_faire",
+        "deadline": ""
+      },
       {
         "texte": "Envoi factures impayées",
         "etat": "fait",
@@ -198,6 +199,11 @@
     "taches": [
       {
         "texte": "amener armoire à Ovro",
+        "etat": "a_faire",
+        "deadline": ""
+      },
+      {
+        "texte": "mesurer armoire",
         "etat": "a_faire",
         "deadline": ""
       },
