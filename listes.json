@@ -13,12 +13,6 @@
         "etat": "a_faire",
         "deadline": "2026-11-29",
         "origine": "Admin"
-      },
-      {
-        "texte": "Envoyer feuille d'impôt Valais",
-        "etat": "a_faire",
-        "deadline": "2026-11-29",
-        "origine": "Admin"
       }
     ],
     "speciale": true
@@ -151,6 +145,16 @@
         "texte": "Facture FNS",
         "etat": "fait",
         "deadline": ""
+      },
+      {
+        "texte": "Relance médiatrice",
+        "etat": "fait",
+        "deadline": ""
+      },
+      {
+        "texte": "Remercier Matt + miss ofen",
+        "etat": "fait",
+        "deadline": ""
       }
     ]
   },
@@ -158,7 +162,17 @@
     "nom": "Admin",
     "taches": [
       {
+        "texte": "Acheter carnet de timbres à 1.20",
+        "etat": "a_faire",
+        "deadline": ""
+      },
+      {
         "texte": "Commande et migration Comptabase",
+        "etat": "a_faire",
+        "deadline": ""
+      },
+      {
+        "texte": "payer factures",
         "etat": "a_faire",
         "deadline": ""
       },
@@ -183,6 +197,11 @@
         "deadline": "2026-10-25"
       },
       {
+        "texte": "Envoyer feuille d'impôt Valais",
+        "etat": "fait",
+        "deadline": "2026-11-29"
+      },
+      {
         "texte": "Pointage factures 2025",
         "etat": "fait",
         "deadline": ""
@@ -199,6 +218,11 @@
     "taches": [
       {
         "texte": "amener armoire à Ovro",
+        "etat": "a_faire",
+        "deadline": ""
+      },
+      {
+        "texte": "Envoyer formulaire taxes ovro",
         "etat": "a_faire",
         "deadline": ""
       },
@@ -226,6 +250,11 @@
         "texte": "Vider frigo",
         "etat": "fait",
         "deadline": "2026-10-25"
+      },
+      {
+        "texte": "remplir formulaire taxes Ovro",
+        "etat": "fait",
+        "deadline": ""
       }
     ]
   }
